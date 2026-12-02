@@ -1,0 +1,30 @@
+## Interface: 16001
+## Title: Psicopata
+## Notes: Livro de registros de PvP: abates, golpes fatais, derrotas, dano causado, honra e vítima preferida, por total, semana e dia. Avisa a guilda ou o seu canal quando você abate ou é derrotado, e na hora quem do canal também tem o Psicopata. Criado por CLAD Holland.
+## Author: CLAD Holland
+## Version: 1.4.0
+## X-Website: https://github.com/Holland1985/Psicopata
+## X-License: MIT
+## IconTexture: Interface\Icons\INV_Misc_Bone_HumanSkull_01
+## AddonCompartmentFunc: Psicopata_OnAddonCompartmentClick
+## SavedVariablesPerCharacter: PsicopataCharDB
+## SavedVariables: PsicopataLog
+
+# o log em disco carrega primeiro, para pegar ate erros de carregamento
+Log.lua
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Core.lua
+Stats.lua
+Damage.lua
+FriendAlert.lua
+Tooltip.lua
+Notice.lua
+UI.lua
+Options.lua
+Minimap.lua
+Diag.lua

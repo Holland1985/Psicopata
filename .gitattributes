@@ -1,0 +1,5 @@
+*.mp3 binary
+
+# fora do pacote das releases
+.gitattributes export-ignore
+.gitignore export-ignore

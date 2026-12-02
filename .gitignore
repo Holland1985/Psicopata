@@ -1,0 +1,10 @@
+# cópias de trabalho
+*.bak
+
+# cache do Python (Tools)
+__pycache__/
+*.pyc
+
+# arquivos do Windows
+Thumbs.db
+desktop.ini
